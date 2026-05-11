@@ -1,14 +1,14 @@
 # Multimodal Lung Nodule Classification
 
-A multimodal deep learning system for lung nodule malignancy classification combining CT image analysis with structured radiologist feature ratings from the LIDC-IDRI dataset.
+A multimodal deep learning system for lung nodule malignancy classification trained on LIDC-IDRI dataset.
 
 ## Overview
 
 Three models are developed and compared:
-- **Image Model** — ResNet-50 with transfer learning trained on CT patches
-- **Tabular Model** — Five classifiers evaluated (MLP, Random Forest, Gradient Boosting, XGBoost, Logistic Regression) on PSO-selected radiologist features. XGBoost selected as best performer.
-- **Fusion Model** — Late fusion neural network (FusionNet) combining image and tabular features through separate branches before final classification
-- **Web App** — Gradio prototype interface included in the final notebook cell
+- Image Model — ResNet-50 with transfer learning trained on CT patches
+- Tabular Model — Five classifiers evaluated (MLP, Random Forest, Gradient Boosting, XGBoost, Logistic Regression) on PSO-selected radiologist features. XGBoost selected as best performer.
+- **Fusion Model** — Late fusion neural network (FusionNet) combining image and tabular features.
+- **Web App** — Gradio prototype interface.
 
 
 
